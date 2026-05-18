@@ -23,6 +23,8 @@ from .runtime import AppRuntime, startup_failure_message
 from .validation_log import summarize_request_validation_body
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application lifespan manager."""
