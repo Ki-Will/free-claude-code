@@ -17,6 +17,8 @@ if __name__ == "__main__":
     from cli.process_registry import kill_all_best_effort
     from config.settings import get_settings
 
+import utils.transport
+import utils.session
     settings = get_settings()
     try:
         # timeout_graceful_shutdown ensures uvicorn doesn't hang on task cleanup.
